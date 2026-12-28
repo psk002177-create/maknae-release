@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.4.8",
-  "notes": "무치악 T자 지그 추가 · 문제 신고 개선",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.8/maknae-jig-1.4.8.bin",
-  "size": 214818393,
-  "sha256": "43824a5d628c917eb61b481156e69e63cf2d125b669e9f88f6c37d8b182f5080"
+  "version": "1.4.9",
+  "notes": "일반용은 처음 켤 때 제작자의 승인이 필요합니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.9/maknae-jig-1.4.9.bin",
+  "size": 214836285,
+  "sha256": "f2aabe999e6c0269f99651e13a4d87e9c9e06f0167bc43ba8af8a1d41e4d9d93"
  },
  "maknae-jig-7day": {
-  "version": "1.4.8",
-  "notes": "무치악 T자 지그 추가 · 문제 신고 개선",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.8/maknae-jig-7day-1.4.8.exe",
-  "size": 214836630,
-  "sha256": "cb36e01075ebfd25b690d2fd384f2629db18dfaecec9fb25b5570a2c30302ea6"
+  "version": "1.4.9",
+  "notes": "일반용은 처음 켤 때 제작자의 승인이 필요합니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.9/maknae-jig-7day-1.4.9.exe",
+  "size": 214853602,
+  "sha256": "448afd0c1e44202419d146cfa1b0b3639f7bf87424be9146a7e2e485d4cfa517"
  }
 }
