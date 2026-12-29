@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.4.9",
-  "notes": "일반용은 처음 켤 때 제작자의 승인이 필요합니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.9/maknae-jig-1.4.9.bin",
-  "size": 214836285,
-  "sha256": "f2aabe999e6c0269f99651e13a4d87e9c9e06f0167bc43ba8af8a1d41e4d9d93"
+  "version": "1.4.10",
+  "notes": "네트워크 드라이브에 저장이 됐는데 실패로 알리던 문제를 고쳤습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.10/maknae-jig-1.4.10.bin",
+  "size": 214838002,
+  "sha256": "faa0e8e0b63c8797adebcd4ea2b099c1f6b3cc7eafb03994d80ed47435d90182"
  },
  "maknae-jig-7day": {
-  "version": "1.4.9",
-  "notes": "일반용은 처음 켤 때 제작자의 승인이 필요합니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.9/maknae-jig-7day-1.4.9.exe",
-  "size": 214853602,
-  "sha256": "448afd0c1e44202419d146cfa1b0b3639f7bf87424be9146a7e2e485d4cfa517"
+  "version": "1.4.10",
+  "notes": "네트워크 드라이브에 저장이 됐는데 실패로 알리던 문제를 고쳤습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.10/maknae-jig-7day-1.4.10.exe",
+  "size": 214856215,
+  "sha256": "67b3b9760b9ece098e85459ab151116167a5bd2e69eb001af6f996ce77d754a3"
  }
 }
