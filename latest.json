@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.4.11",
-  "notes": "한쪽 벽이 곧은 어벗에서 마진이 아래로 잘못 잡히던 문제를 고쳤습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.11/maknae-jig-1.4.11.bin",
-  "size": 214840326,
-  "sha256": "9413805a258eaf3547e63594f42f9f4eef5c13dc3f8bc6b88e07a03bdd82313a"
+  "version": "1.5.1",
+  "notes": "기둥이 기울어진 어벗에서 마진이 한쪽만 위로 잡히던 문제를 고치고, 3Shape 시각화 출력 폴더도 열 수 있습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.1/maknae-jig-1.5.1.bin",
+  "size": 214849505,
+  "sha256": "3094f55084b30414cb7de07fc1fadba4141e660871f1d51081bd76ff934dd5e2"
  },
  "maknae-jig-7day": {
-  "version": "1.4.11",
-  "notes": "한쪽 벽이 곧은 어벗에서 마진이 아래로 잘못 잡히던 문제를 고쳤습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.11/maknae-jig-7day-1.4.11.exe",
-  "size": 214855972,
-  "sha256": "263bf5b5591c47cc0bcffbc890915829024fd5a6569cac21f35c291fee81c20b"
+  "version": "1.5.1",
+  "notes": "기둥이 기울어진 어벗에서 마진이 한쪽만 위로 잡히던 문제를 고치고, 3Shape 시각화 출력 폴더도 열 수 있습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.1/maknae-jig-7day-1.5.1.exe",
+  "size": 214867493,
+  "sha256": "1577622a85531ce271cc29b5fcf31663ace2b293a4e4aebe69487d38bff7d513"
  }
 }
