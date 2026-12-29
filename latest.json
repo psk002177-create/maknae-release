@@ -1,10 +1,10 @@
 {
  "maknae": {
-  "version": "1.25.0",
-  "notes": "치투박스 자동 불러오기 · 날짜별 목록 · 새 버전 저절로 받기",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.25.0/maknae-1.25.0.exe",
-  "size": 42148475,
-  "sha256": "4af5901df599593efa70e2f84ea130241b27358358b8854d5cd280060a19693c"
+  "version": "1.25.1",
+  "notes": "창을 최대화하면 카드가 1열로 나오던 문제를 고쳤습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.25.1/maknae-1.25.1.exe",
+  "size": 42158172,
+  "sha256": "7a5ed9d8a744b085af27b94085e4853d1eb004dd3961d649c394592265db4979"
  },
  "autojig": {
   "version": "1.2.0",
