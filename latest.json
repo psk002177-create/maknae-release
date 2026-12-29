@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.4.10",
-  "notes": "네트워크 드라이브에 저장이 됐는데 실패로 알리던 문제를 고쳤습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.10/maknae-jig-1.4.10.bin",
-  "size": 214838002,
-  "sha256": "faa0e8e0b63c8797adebcd4ea2b099c1f6b3cc7eafb03994d80ed47435d90182"
+  "version": "1.4.11",
+  "notes": "한쪽 벽이 곧은 어벗에서 마진이 아래로 잘못 잡히던 문제를 고쳤습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.4.11/maknae-jig-1.4.11.bin",
+  "size": 214840326,
+  "sha256": "9413805a258eaf3547e63594f42f9f4eef5c13dc3f8bc6b88e07a03bdd82313a"
  },
  "maknae-jig-7day": {
-  "version": "1.4.10",
-  "notes": "네트워크 드라이브에 저장이 됐는데 실패로 알리던 문제를 고쳤습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.10/maknae-jig-7day-1.4.10.exe",
-  "size": 214856215,
-  "sha256": "67b3b9760b9ece098e85459ab151116167a5bd2e69eb001af6f996ce77d754a3"
+  "version": "1.4.11",
+  "notes": "한쪽 벽이 곧은 어벗에서 마진이 아래로 잘못 잡히던 문제를 고쳤습니다",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.4.11/maknae-jig-7day-1.4.11.exe",
+  "size": 214855972,
+  "sha256": "263bf5b5591c47cc0bcffbc890915829024fd5a6569cac21f35c291fee81c20b"
  }
 }
