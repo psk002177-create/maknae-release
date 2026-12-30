@@ -1,10 +1,10 @@
 {
  "maknae": {
-  "version": "1.25.1",
-  "notes": "창을 최대화하면 카드가 1열로 나오던 문제를 고쳤습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.25.1/maknae-1.25.1.exe",
-  "size": 42158172,
-  "sha256": "7a5ed9d8a744b085af27b94085e4853d1eb004dd3961d649c394592265db4979"
+  "version": "1.26.0",
+  "notes": "치투박스: 추가 폴더에서 모델 불러오기, 모델은 교합면이 위로",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.26.0/maknae-1.26.0.exe",
+  "size": 42171735,
+  "sha256": "006cb819f56d13815e3e51462151adab3e1f0e90e7246aed6ee36658cc96e011"
  },
  "autojig": {
   "version": "1.2.0",
