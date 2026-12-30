@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.5.1",
-  "notes": "기둥이 기울어진 어벗에서 마진이 한쪽만 위로 잡히던 문제를 고치고, 3Shape 시각화 출력 폴더도 열 수 있습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.1/maknae-jig-1.5.1.bin",
-  "size": 214849505,
-  "sha256": "3094f55084b30414cb7de07fc1fadba4141e660871f1d51081bd76ff934dd5e2"
+  "version": "1.5.2",
+  "notes": "걸 치아가 없을 때 날개를 잇몸에 맞춤, 위아래턱 케이스 오류 고침",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.2/maknae-jig-1.5.2.bin",
+  "size": 214858459,
+  "sha256": "4000be9c0bb5b35f43d45aabf3ba9361594a2dd072a6948294407b425efc1c9c"
  },
  "maknae-jig-7day": {
-  "version": "1.5.1",
-  "notes": "기둥이 기울어진 어벗에서 마진이 한쪽만 위로 잡히던 문제를 고치고, 3Shape 시각화 출력 폴더도 열 수 있습니다",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.1/maknae-jig-7day-1.5.1.exe",
-  "size": 214867493,
-  "sha256": "1577622a85531ce271cc29b5fcf31663ace2b293a4e4aebe69487d38bff7d513"
+  "version": "1.5.2",
+  "notes": "걸 치아가 없을 때 날개를 잇몸에 맞춤, 위아래턱 케이스 오류 고침",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.2/maknae-jig-7day-1.5.2.exe",
+  "size": 214879356,
+  "sha256": "46cd07c5f72ad4a0ce2ab48b75473ea6bb8feb6a4aae90e3871c1d517dd95ac2"
  }
 }
