@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.5.4",
-  "notes": "기성 어벗 케이스는 크라운에 바로 날개를 달고, 옆 치아에 닿지 않게 띄움",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.4/maknae-jig-1.5.4.bin",
-  "size": 214897810,
-  "sha256": "063776e42b86df568920c8e7451777aa4def1d8e49b1beb891a858da0392f201"
+  "version": "1.5.5",
+  "notes": "기성 어벗 크라운: 끼울 때 옆 치아에 걸리지 않게 컨택 틈을 0.3mm로 넓힘",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.5/maknae-jig-1.5.5.bin",
+  "size": 214902575,
+  "sha256": "0cfa665af6f5a3d1718a11bced6ba605d378574e045723d615769a7f0d451426"
  },
  "maknae-jig-7day": {
-  "version": "1.5.4",
-  "notes": "기성 어벗 케이스는 크라운에 바로 날개를 달고, 옆 치아에 닿지 않게 띄움",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.4/maknae-jig-7day-1.5.4.exe",
-  "size": 214915269,
-  "sha256": "fcbb64ce117f194145941f3a44715577bbdd2bc81d9ae1d042353d746cd01c0e"
+  "version": "1.5.5",
+  "notes": "기성 어벗 크라운: 끼울 때 옆 치아에 걸리지 않게 컨택 틈을 0.3mm로 넓힘",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.5/maknae-jig-7day-1.5.5.exe",
+  "size": 214920090,
+  "sha256": "bc252fc31dc509d234105413fd74ed6964f14521852916e5ea61854123ed6e33"
  }
 }
