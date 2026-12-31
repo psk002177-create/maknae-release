@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.5.3",
-  "notes": "마진: 임플란트가 붙은 기운 어벗에서 마진을 잘못 잡던 것 고침",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.3/maknae-jig-1.5.3.bin",
-  "size": 214863555,
-  "sha256": "19041b44980618da3334a44306dd752126ffdd2b7ff419fb593a2eb8d5a4db72"
+  "version": "1.5.4",
+  "notes": "기성 어벗 케이스는 크라운에 바로 날개를 달고, 옆 치아에 닿지 않게 띄움",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.4/maknae-jig-1.5.4.bin",
+  "size": 214897810,
+  "sha256": "063776e42b86df568920c8e7451777aa4def1d8e49b1beb891a858da0392f201"
  },
  "maknae-jig-7day": {
-  "version": "1.5.3",
-  "notes": "마진: 임플란트가 붙은 기운 어벗에서 마진을 잘못 잡던 것 고침",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.3/maknae-jig-7day-1.5.3.exe",
-  "size": 214881513,
-  "sha256": "9be35653fb43d7719f52ec596d27cb7f2ead723daae89ab861071b9efe3dae9a"
+  "version": "1.5.4",
+  "notes": "기성 어벗 케이스는 크라운에 바로 날개를 달고, 옆 치아에 닿지 않게 띄움",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.4/maknae-jig-7day-1.5.4.exe",
+  "size": 214915269,
+  "sha256": "fcbb64ce117f194145941f3a44715577bbdd2bc81d9ae1d042353d746cd01c0e"
  }
 }
