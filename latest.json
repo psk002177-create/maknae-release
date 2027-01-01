@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.5.5",
-  "notes": "기성 어벗 크라운: 끼울 때 옆 치아에 걸리지 않게 컨택 틈을 0.3mm로 넓힘",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.5.5/maknae-jig-1.5.5.bin",
-  "size": 214902575,
-  "sha256": "0cfa665af6f5a3d1718a11bced6ba605d378574e045723d615769a7f0d451426"
+  "version": "1.6.5",
+  "notes": "바이트 지그 추가, 구치부 연결 더 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.6.5/maknae-jig-1.6.5.bin",
+  "size": 217113573,
+  "sha256": "09b2fbc978984f81fb7b0a2d7c6f8345760b020c2268c400bacc3015e9c4197b"
  },
  "maknae-jig-7day": {
-  "version": "1.5.5",
-  "notes": "기성 어벗 크라운: 끼울 때 옆 치아에 걸리지 않게 컨택 틈을 0.3mm로 넓힘",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.5.5/maknae-jig-7day-1.5.5.exe",
-  "size": 214920090,
-  "sha256": "bc252fc31dc509d234105413fd74ed6964f14521852916e5ea61854123ed6e33"
+  "version": "1.6.5",
+  "notes": "바이트 지그 추가, 구치부 연결 더 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.6.5/maknae-jig-7day-1.6.5.exe",
+  "size": 217133339,
+  "sha256": "f954de47e6765b972c79e550ee8685bb02d8efcc1cadc7edf20e7d10e185be98"
  }
 }
