@@ -6,13 +6,6 @@
   "size": 42176170,
   "sha256": "b84c3edbaea625aec8178318d6164d5c59483b491f68c32d3954ee7e20bcca51"
  },
- "autojig": {
-  "version": "1.2.0",
-  "notes": "새 버전 알림 · 문제 신고 추가",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/autojig-v1.2.0/autojig-1.2.0.exe",
-  "size": 211663161,
-  "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
- },
  "maknae-jig": {
   "version": "1.6.6",
   "notes": "바이트 지그 추가, 구치부 연결 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침, 내부 정리",
