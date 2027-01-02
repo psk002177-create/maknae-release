@@ -1,10 +1,10 @@
 {
  "maknae": {
-  "version": "1.26.0",
-  "notes": "치투박스: 추가 폴더에서 모델 불러오기, 모델은 교합면이 위로",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.26.0/maknae-1.26.0.exe",
-  "size": 42171735,
-  "sha256": "006cb819f56d13815e3e51462151adab3e1f0e90e7246aed6ee36658cc96e011"
+  "version": "1.27.1",
+  "notes": "새 버전 저절로 받기, 창은 하나만, 내부 정리",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-v1.27.1/maknae-1.27.1.exe",
+  "size": 42176170,
+  "sha256": "b84c3edbaea625aec8178318d6164d5c59483b491f68c32d3954ee7e20bcca51"
  },
  "autojig": {
   "version": "1.2.0",
