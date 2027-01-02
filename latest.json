@@ -14,17 +14,17 @@
   "sha256": "1459dd0e688f64618abcc28ce47a01ae75ecc85d57e6b9b57ec8c8c5cda7aaf4"
  },
  "maknae-jig": {
-  "version": "1.6.5",
-  "notes": "바이트 지그 추가, 구치부 연결 더 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.6.5/maknae-jig-1.6.5.bin",
-  "size": 217113573,
-  "sha256": "09b2fbc978984f81fb7b0a2d7c6f8345760b020c2268c400bacc3015e9c4197b"
+  "version": "1.6.6",
+  "notes": "바이트 지그 추가, 구치부 연결 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침, 내부 정리",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-v1.6.6/maknae-jig-1.6.6.bin",
+  "size": 217117120,
+  "sha256": "983d2e408a9874c01b2ca3ccae4815b9a40e1a84a2368c501aace3ae171c2f34"
  },
  "maknae-jig-7day": {
-  "version": "1.6.5",
-  "notes": "바이트 지그 추가, 구치부 연결 더 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침",
-  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.6.5/maknae-jig-7day-1.6.5.exe",
-  "size": 217133339,
-  "sha256": "f954de47e6765b972c79e550ee8685bb02d8efcc1cadc7edf20e7d10e185be98"
+  "version": "1.6.6",
+  "notes": "바이트 지그 추가, 구치부 연결 곧게, 어벗 눌러 치아 고르기, 큰 케이스 멈춤 없이 빠르게, 한 번만 켜지게, 꺼지던 문제 고침, 내부 정리",
+  "url": "https://github.com/psk002177-create/maknae-release/releases/download/maknae-jig-7day-v1.6.6/maknae-jig-7day-1.6.6.exe",
+  "size": 217133621,
+  "sha256": "ec639bfe96a1a190650a8a80f4cb4a810546b7ada1a2a217e6a506f5713247ae"
  }
 }
